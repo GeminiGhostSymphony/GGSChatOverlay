@@ -5258,6 +5258,319 @@
                     "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/95507c79-f87e-4a0d-9940-92af830b3b36/3"
                 }
             ]
+        },
+        {
+            "set_id": "pinata-breaker",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/d0ab8d1d-d0b1-409c-b937-7bab3a9ee35f/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/d0ab8d1d-d0b1-409c-b937-7bab3a9ee35f/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/d0ab8d1d-d0b1-409c-b937-7bab3a9ee35f/3"
+                },
+                {
+                    "id": "10",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/b063b0cc-a6b2-4530-8093-009e25fb2b34/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/b063b0cc-a6b2-4530-8093-009e25fb2b34/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/b063b0cc-a6b2-4530-8093-009e25fb2b34/3"
+                },
+                {
+                    "id": "100",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/bcf18642-0e0e-4dd9-bb54-9facebf49cf8/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/bcf18642-0e0e-4dd9-bb54-9facebf49cf8/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/bcf18642-0e0e-4dd9-bb54-9facebf49cf8/3"
+                },
+                {
+                    "id": "25",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/1dbea118-6d33-4d03-8162-b09bbe3e1934/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/1dbea118-6d33-4d03-8162-b09bbe3e1934/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/1dbea118-6d33-4d03-8162-b09bbe3e1934/3"
+                },
+                {
+                    "id": "5",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/2118f31e-dc67-46f0-bcc9-4eaae527f4ce/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/2118f31e-dc67-46f0-bcc9-4eaae527f4ce/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/2118f31e-dc67-46f0-bcc9-4eaae527f4ce/3"
+                },
+                {
+                    "id": "50",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/148c24bd-17f1-4b9b-945a-24e2057d10b4/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/148c24bd-17f1-4b9b-945a-24e2057d10b4/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/148c24bd-17f1-4b9b-945a-24e2057d10b4/3"
+                }
+            ]
+        },
+        {
+            "set_id": "pinata-mvp",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/8d86e708-cf99-4141-9d1f-46e68ab0504a/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/8d86e708-cf99-4141-9d1f-46e68ab0504a/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/8d86e708-cf99-4141-9d1f-46e68ab0504a/3"
+                },
+                {
+                    "id": "10",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/75a98ced-97b4-48b7-81f2-c6a2589ae7af/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/75a98ced-97b4-48b7-81f2-c6a2589ae7af/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/75a98ced-97b4-48b7-81f2-c6a2589ae7af/3"
+                },
+                {
+                    "id": "100",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/9f84e739-27b2-4d76-8e9d-d83647281b20/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/9f84e739-27b2-4d76-8e9d-d83647281b20/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/9f84e739-27b2-4d76-8e9d-d83647281b20/3"
+                },
+                {
+                    "id": "25",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/b14b6ce3-0720-4dca-b5c6-0e377fde454f/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/b14b6ce3-0720-4dca-b5c6-0e377fde454f/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/b14b6ce3-0720-4dca-b5c6-0e377fde454f/3"
+                },
+                {
+                    "id": "5",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/e957174e-42f8-423e-ae49-576073174545/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/e957174e-42f8-423e-ae49-576073174545/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/e957174e-42f8-423e-ae49-576073174545/3"
+                },
+                {
+                    "id": "50",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/b66c3603-1373-4200-824c-3b7548aa288e/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/b66c3603-1373-4200-824c-3b7548aa288e/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/b66c3603-1373-4200-824c-3b7548aa288e/3"
+                }
+            ]
+        },
+        {
+            "set_id": "purple-recap",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/dd99dfc1-45c1-4c38-a327-8e2986476b44/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/dd99dfc1-45c1-4c38-a327-8e2986476b44/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/dd99dfc1-45c1-4c38-a327-8e2986476b44/3"
+                }
+            ]
+        },
+        {
+            "set_id": "silver-recap",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/1e7369dc-890d-4ca2-9462-5124c81ff1b3/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/1e7369dc-890d-4ca2-9462-5124c81ff1b3/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/1e7369dc-890d-4ca2-9462-5124c81ff1b3/3"
+                }
+            ]
+        },
+        {
+            "set_id": "gold-recap",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/0256bae9-c609-46e6-ae1e-3ff95e98b63d/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/0256bae9-c609-46e6-ae1e-3ff95e98b63d/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/0256bae9-c609-46e6-ae1e-3ff95e98b63d/3"
+                }
+            ]
+        },
+        {
+            "set_id": "apex-sigil",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/990f5027-ad94-473b-88d9-7c9dd74b8edd/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/990f5027-ad94-473b-88d9-7c9dd74b8edd/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/990f5027-ad94-473b-88d9-7c9dd74b8edd/3"
+                }
+            ]
+        },
+        {
+            "set_id": "predator-icon",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/e9ef330a-86fc-40fc-b171-a0773acb8f6c/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/e9ef330a-86fc-40fc-b171-a0773acb8f6c/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/e9ef330a-86fc-40fc-b171-a0773acb8f6c/3"
+                }
+            ]
+        },
+        {
+            "set_id": "clixmas",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/0ae5be58-e857-48be-bcba-79237374eee1/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/0ae5be58-e857-48be-bcba-79237374eee1/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/0ae5be58-e857-48be-bcba-79237374eee1/3"
+                }
+            ]
+        },
+        {
+            "set_id": "santa-clix",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/094fe97c-a0ae-4028-b172-4a843c02794b/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/094fe97c-a0ae-4028-b172-4a843c02794b/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/094fe97c-a0ae-4028-b172-4a843c02794b/3"
+                }
+            ]
+        },
+        {
+            "set_id": "extractionin",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/bb2454a9-57b8-42e5-8fa1-d5f34d13438b/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/bb2454a9-57b8-42e5-8fa1-d5f34d13438b/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/bb2454a9-57b8-42e5-8fa1-d5f34d13438b/3"
+                }
+            ]
+        },
+        {
+            "set_id": "festive-gift",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/5b63e522-4e0b-4051-bf00-fdeaa7681d0c/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/5b63e522-4e0b-4051-bf00-fdeaa7681d0c/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/5b63e522-4e0b-4051-bf00-fdeaa7681d0c/3"
+                }
+            ]
+        },
+        {
+            "set_id": "festive-skull",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/65dd8be5-ce43-4edb-b51e-6b2e4894746b/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/65dd8be5-ce43-4edb-b51e-6b2e4894746b/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/65dd8be5-ce43-4edb-b51e-6b2e4894746b/3"
+                }
+            ]
+        },
+        {
+            "set_id": "rustmas-2026",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/5901a8f4-a868-42db-89ab-4cfde32099c0/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/5901a8f4-a868-42db-89ab-4cfde32099c0/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/5901a8f4-a868-42db-89ab-4cfde32099c0/3"
+                }
+            ]
+        },
+        {
+            "set_id": "dragonwilds-prayer-icon",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/ab888886-d15d-47d5-925a-69255dbc9fb4/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/ab888886-d15d-47d5-925a-69255dbc9fb4/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/ab888886-d15d-47d5-925a-69255dbc9fb4/3"
+                }
+            ]
+        },
+        {
+            "set_id": "witcher-holidays-ciri",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/6384f1b7-ba6d-4caf-8b00-330182524219/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/6384f1b7-ba6d-4caf-8b00-330182524219/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/6384f1b7-ba6d-4caf-8b00-330182524219/3"
+                }
+            ]
+        },
+        {
+            "set_id": "witcher-holidays-geralt",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/36680bf1-6216-4261-ae66-9b4d1d2a0d4d/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/36680bf1-6216-4261-ae66-9b4d1d2a0d4d/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/36680bf1-6216-4261-ae66-9b4d1d2a0d4d/3"
+                }
+            ]
+        },
+        {
+            "set_id": "two-point-dino",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/b950d645-267a-4517-9be6-f2249a4bd0f9/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/b950d645-267a-4517-9be6-f2249a4bd0f9/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/b950d645-267a-4517-9be6-f2249a4bd0f9/3"
+                }
+            ]
+        },
+        {
+            "set_id": "two-point-pet-rock",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/dde17460-284c-43f8-b694-1766dfe3e1bb/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/dde17460-284c-43f8-b694-1766dfe3e1bb/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/dde17460-284c-43f8-b694-1766dfe3e1bb/3"
+                }
+            ]
+        },
+        {
+            "set_id": "support-a-streamer-2027",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/c36a1cee-b233-4e3a-8850-de5c5b87fd6b/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/c36a1cee-b233-4e3a-8850-de5c5b87fd6b/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/c36a1cee-b233-4e3a-8850-de5c5b87fd6b/3"
+                }
+            ]
+        },
+        {
+            "set_id": "fallout-76-world-pets",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/966e7cee-132a-408b-be36-6f3a28098177/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/966e7cee-132a-408b-be36-6f3a28098177/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/966e7cee-132a-408b-be36-6f3a28098177/3"
+                }
+            ]
+        },
+        {
+            "set_id": "giving",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/9c93e189-9078-42a4-8b76-a36fb964faa2/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/9c93e189-9078-42a4-8b76-a36fb964faa2/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/9c93e189-9078-42a4-8b76-a36fb964faa2/3"
+                }
+            ]
+        },
+        {
+            "set_id": "givinger",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/c7be81e7-dea7-4bb1-ab75-1a12e3fd2c7e/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/c7be81e7-dea7-4bb1-ab75-1a12e3fd2c7e/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/c7be81e7-dea7-4bb1-ab75-1a12e3fd2c7e/3"
+                }
+            ]
+        },
+        {
+            "set_id": "givingest",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/2707c6a5-51a4-4a9d-a726-8f53c964e76a/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/2707c6a5-51a4-4a9d-a726-8f53c964e76a/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/2707c6a5-51a4-4a9d-a726-8f53c964e76a/3"
+                }
+            ]
         }
     ]
 }
