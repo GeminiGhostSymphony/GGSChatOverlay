@@ -5736,6 +5736,28 @@
                     "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/482e3561-7121-4392-be67-c49d496ae670/3"
                 }
             ]
+        },
+        {
+            "set_id": "merlies",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/73fdb5b6-59dc-41ff-8557-8f09144415b2/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/73fdb5b6-59dc-41ff-8557-8f09144415b2/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/73fdb5b6-59dc-41ff-8557-8f09144415b2/3"
+                }
+            ]
+        },
+        {
+            "set_id": "mega-man",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/a26e8324-4b69-47ae-9624-71c6e8d639ee/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/a26e8324-4b69-47ae-9624-71c6e8d639ee/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/a26e8324-4b69-47ae-9624-71c6e8d639ee/3"
+                }
+            ]
         }
     ]
 }
