@@ -5758,6 +5758,61 @@
                     "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/a26e8324-4b69-47ae-9624-71c6e8d639ee/3"
                 }
             ]
+        },
+        {
+            "set_id": "2026-gtws-finals---skyline",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/efa59ca8-6a1e-4172-b86e-195c421d6707/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/efa59ca8-6a1e-4172-b86e-195c421d6707/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/efa59ca8-6a1e-4172-b86e-195c421d6707/3"
+                }
+            ]
+        },
+        {
+            "set_id": "brysko",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/9d82910c-9391-42b5-b60b-de4f243e1c48/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/9d82910c-9391-42b5-b60b-de4f243e1c48/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/9d82910c-9391-42b5-b60b-de4f243e1c48/3"
+                }
+            ]
+        },
+        {
+            "set_id": "dnd-mimic",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/f98071e7-39cd-40d0-9379-38af48edcb3b/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/f98071e7-39cd-40d0-9379-38af48edcb3b/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/f98071e7-39cd-40d0-9379-38af48edcb3b/3"
+                }
+            ]
+        },
+        {
+            "set_id": "dnd-red-dragon",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/8efc70c8-63d7-440a-924a-a0dd8324a0e0/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/8efc70c8-63d7-440a-924a-a0dd8324a0e0/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/8efc70c8-63d7-440a-924a-a0dd8324a0e0/3"
+                }
+            ]
+        },
+        {
+            "set_id": "xenoflora",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/e3e12ac0-d534-4f72-ac3c-b97bf10e075e/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/e3e12ac0-d534-4f72-ac3c-b97bf10e075e/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/e3e12ac0-d534-4f72-ac3c-b97bf10e075e/3"
+                }
+            ]
         }
     ]
 }
