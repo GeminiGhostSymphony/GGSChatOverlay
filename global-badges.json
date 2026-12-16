@@ -5879,6 +5879,17 @@
                     "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/dab312e2-783a-4683-831b-59eb15cfe491/3"
                 }
             ]
+        },
+        {
+            "set_id": "proto-man",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/411a3fc2-565c-47ca-bfd1-a14850e3d737/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/411a3fc2-565c-47ca-bfd1-a14850e3d737/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/411a3fc2-565c-47ca-bfd1-a14850e3d737/3"
+                }
+            ]
         }
     ]
 }
