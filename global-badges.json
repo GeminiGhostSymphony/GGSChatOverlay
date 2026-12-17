@@ -5890,6 +5890,17 @@
                     "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/411a3fc2-565c-47ca-bfd1-a14850e3d737/3"
                 }
             ]
+        },
+        {
+            "set_id": "marvel-rivals-frogjolnir",
+            "versions": [
+                {
+                    "id": "1",
+                    "image_url_1x": "https://static-cdn.jtvnw.net/badges/v1/4a958ac7-bf67-4c5a-8353-af82a03a5e70/3",
+                    "image_url_2x": "https://static-cdn.jtvnw.net/badges/v1/4a958ac7-bf67-4c5a-8353-af82a03a5e70/3",
+                    "image_url_4x": "https://static-cdn.jtvnw.net/badges/v1/4a958ac7-bf67-4c5a-8353-af82a03a5e70/3"
+                }
+            ]
         }
     ]
 }
